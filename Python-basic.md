@@ -7,10 +7,13 @@ Format specifier
  %s: to denote string`
 `e.g: my_name='Bal Mukund'`
 `print "Let's talk about %s" %my_name`
-### Some more format characters:
 
+For multiple variable ,please add all variables inside parenthesis separated by comma
 e.g: print"He's %d cm tall,which is around %d inch tall" %(height,height_inch)
 Output: He's 181 cm tall,which is around 71 inch tall
+
+
+### Some more format characters:
 
 
 * *d	Signed integer decimal.	
