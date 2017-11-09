@@ -9,19 +9,20 @@ Format specifier
 `print "Let's talk about %s" %my_name`
 ### Some more format characters:
 
-d	Signed integer decimal.	
-i	Signed integer decimal.	
-o	Unsigned octal.	(1)
-u	Unsigned decimal.	
-x	Unsigned hexadecimal (lowercase).	
-X	Unsigned hexadecimal (uppercase).	
-e	Floating point exponential format (lowercase).	
-E	Floating point exponential format (uppercase).	
-f	Floating point decimal format.	
-F	Floating point decimal format.	
-g	Same as "e" if exponent is greater than -4 or less than precision, "f" otherwise.	
-G	Same as "E" if exponent is greater than -4 or less than precision, "F" otherwise.	
-c	Single character (accepts integer or single character string).	
-r	String (converts any python object using repr()).	
-s	String (converts any python object using str()).	
-%	No argument is converted, results in a "%" character in the result.
+
+*d	Signed integer decimal.	
+*i	Signed integer decimal.	
+*o	Unsigned octal.	(1)
+*u	Unsigned decimal.	
+*x	Unsigned hexadecimal (lowercase).	
+*X	Unsigned hexadecimal (uppercase).	
+*e	Floating point exponential format (lowercase).	
+*E	Floating point exponential format (uppercase).	
+*f	Floating point decimal format.	
+*F	Floating point decimal format.	
+*g	Same as "e" if exponent is greater than -4 or less than precision, "f" otherwise.	
+*G	Same as "E" if exponent is greater than -4 or less than precision, "F" otherwise.	
+*c	Single character (accepts integer or single character string).	
+*r	String (converts any python object using repr()).	
+*s	String (converts any python object using str()).	
+*%	No argument is converted, results in a "%" character in the result.
