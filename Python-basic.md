@@ -9,6 +9,9 @@ Format specifier
 `print "Let's talk about %s" %my_name`
 ### Some more format characters:
 
+e.g: print"He's %d cm tall,which is around %d inch tall" %(height,height_inch)
+Output: He's 181 cm tall,which is around 71 inch tall
+
 
 * *d	Signed integer decimal.	
 * *i	Signed integer decimal.	
