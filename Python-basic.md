@@ -37,3 +37,5 @@ Output: He's 181 cm tall,which is around 71 inch tall
 
 ***
 ### Python Object Oriented COncept
+
+While crating class, create constructor. Constructor has first parameter as self
