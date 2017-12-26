@@ -55,3 +55,13 @@ e.g:
 1. Type command : sqlite3 test.db
 1. Observe sqlite database is created
 1. To check type .databases and hot enter
+
+
+***
+### Create table:
+import sqlite3 as db
+conn=db.connect('test.db')
+cursor=conn.cursor()
+cursor.execute("create table films(title text,year text,director text)")
+print("table created")
+
