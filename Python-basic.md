@@ -45,3 +45,11 @@ e.g:
      self.first=first;
 
 `
+
+
+***
+Creating sqlite database:
+Download sqlite binary 
+Unzip it,create sqlite folder in C drive and keep executable in directory
+Login to command prompt and move to sqlite directory by : cd \sqlite
+Type command : sqlite3 test.db
