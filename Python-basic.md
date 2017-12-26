@@ -65,3 +65,6 @@ cursor=conn.cursor()
 cursor.execute("create table films(title text,year text,director text)")
 print("table created")
 
+
+***
+### Insert Data:
