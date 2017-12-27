@@ -5,7 +5,7 @@ Format specifier
 `e.g: my_height=181 `
 `print"He's %d cm tall."%my_height`
  %s: to denote string`
-`e.g: my_name='Bal Mukund'`
+`e.g: my_name='Bal Mukund'`  
 `print "Let's talk about %s" %my_name`
 
 For multiple variable ,please add all variables inside parenthesis separated by comma
@@ -123,3 +123,11 @@ server.login(username,password)
 server.sendmail(fromaddr,toaddr,msg.as_string())
 server.quit()
 }}}
+
+
+
+----
+
+**Open url/file content -suning ullib**
+import urllib
+urllib.urlretrieve("http://www.findmybarclaycard.com",filename="FMBCcontent")
