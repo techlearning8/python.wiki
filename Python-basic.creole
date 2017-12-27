@@ -128,7 +128,7 @@ server.quit()
 
 ----
 
-**Open url/file content -suning ullib**  
+**Open url/file content -using ullib**  
 {{{
 import urllib
 urllib.urlretrieve("http://www.findmybarclaycard.com",filename="FMBCcontent")
