@@ -94,3 +94,8 @@ rows=cursor.fetchall()
 for row in rows:
 	print("%s %s" % (row[0], row[1]))
 }}}
+
+
+----
+
+**Send email**
