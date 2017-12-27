@@ -67,4 +67,30 @@ print("table created")
 
 
 ***
-### Insert Data:
+### Insert Data with examples:
+{{{
+import sqlite3 as db
+
+conn= db.connect('test.db')
+cursor=conn.cursor()
+cursor.execute("drop table if exists temps")
+cursor.execute("create table temps(date text,temp int)")
+cursor.execute('insert into temps values("12/1/2011",35)')
+cursor.execute('insert into temps values("12/3/2011",42)')
+cursor.execute('insert into temps values("12/5/2011",38)')
+cursor.execute('insert into temps values("12/6/2011",40)')
+cursor.execute('insert into temps values("12/9/2011",48)')
+conn.row_factory=db.Row
+cursor.execute("select * from temps")
+
+rows=cursor.fetchall()
+for row in rows:
+	print("%s %s" % (row[0], row[1]))
+
+cursor.execute("delete from temps where temp=42")
+cursor.execute("select * from temps")
+
+rows=cursor.fetchall()
+for row in rows:
+	print("%s %s" % (row[0], row[1]))
+}}}
