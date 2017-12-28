@@ -140,20 +140,21 @@ urllib.urlretrieve("http://www.findmybarclaycard.com",filename="FMBCcontent")
 
 **Collect form data in html using CGI:**
 
-1. Create html file(form file) in python root directory(say Python 27)
-2. Set form action as CGI file path which has CGI script(e.g:  <form action="/cgi-bin/conv.py">)
-3. Create cgi script here conv.py under cgi-bin folder(must keep script file under cgi-bin folder)
-4. Create html structure of destination file
-5. Use FieldStorage method of CGI to retrieve the data from form field
-6. stitch Field Storage with intended field
-7. Print the data and close the html structure
-8. Run the server using command: python -m CGIHTTPServer
+1. Create html file(form file) in python root directory(say Python 27)  
+2. Set form action as CGI file path which has CGI script(e.g:  <form action="/cgi-bin/conv.py">)  
+3. Create cgi script here conv.py under cgi-bin folder(must keep script file under cgi-bin folder)  
+4. Create html structure of destination file  
+5. Use FieldStorage method of CGI to retrieve the data from form field  
+6. stitch Field Storage with intended field  
+7. Print the data and close the html structure  
+8. Run the server using command: python -m CGIHTTPServer  
 
 Example below:
 
 HTML file:
 
-{{{<!doctype html>
+{{{
+<!doctype html>
 <html>
 <meta charset="utf-8">
 <head>
@@ -169,11 +170,14 @@ HTML file:
 
 </form>
 </body>
-</html>}}}
+</html>
+}}}
 
 Python script using CGI:
 
-{{{import cgi, os, sys
+{{{
+
+import cgi, os, sys
 
 sys.stdout.write("Content-type:text/html\r\n\r\n")
 sys.stdout.write("")
@@ -183,4 +187,5 @@ sys.stdout.write("<h2>Print form data</h2>")
 form= cgi.FieldStorage()
 fahr= (form["firstname"].value)
 sys.stdout.write(fahr)
-sys.stdout.write("</body></html>")}}}
+sys.stdout.write("</body></html>")
+}}}
