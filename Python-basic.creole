@@ -77,7 +77,11 @@ e.g:
 
 
 
-### Insert Data with examples:
+
+----
+
+
+**Insert Data with examples:**
 {{{
 import sqlite3 as db
 
