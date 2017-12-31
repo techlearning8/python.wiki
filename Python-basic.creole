@@ -48,15 +48,20 @@ e.g:
 
 
 ***
-### Creating sqlite database:
 
 
-Download sqlite binary  
-Unzip it,create sqlite folder in C drive and keep executable in directory  
-Login to command prompt and move to sqlite directory by : cd \sqlite  
-Type command : sqlite3 test.db  
-Observe sqlite database is created  
-  To check type .databases and hot enter
+----
+
+
+**Creating sqlite database:**
+
+
+* Download sqlite binary  
+* Unzip it,create sqlite folder in C drive and keep executable in directory  
+* Login to command prompt and move to sqlite directory by : cd \sqlite  
+* Type command : sqlite3 test.db  
+* Observe sqlite database is created  
+* To check type .databases and hot enter
 
 
 ***
