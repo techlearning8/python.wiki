@@ -64,16 +64,19 @@ e.g:
 * To check type .databases and hot enter
 
 
-***
-### Create table:
-import sqlite3 as db
-conn=db.connect('test.db')
-cursor=conn.cursor()
-cursor.execute("create table films(title text,year text,director text)")
-print("table created")
+
+----
 
 
-***
+**Create table:**
+{{{import sqlite3 as db}}}
+{{{conn=db.connect('test.db')}}}
+{{{cursor=conn.cursor()}}}
+{{{cursor.execute("create table films(title text,year text,director text)")}}}
+{{{print("table created")}}}
+
+
+
 ### Insert Data with examples:
 {{{
 import sqlite3 as db
