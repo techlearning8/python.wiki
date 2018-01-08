@@ -204,3 +204,5 @@ fahr= (form["firstname"].value)
 sys.stdout.write(fahr)
 sys.stdout.write("</body></html>")
 }}}
+
+Need to use JQuery for form
